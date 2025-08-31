@@ -1,0 +1,208 @@
+*{
+padding: 0;
+margin: 0;
+text-decoration: none;
+list-style: none;
+}
+header{
+    padding: 10px;
+justify-content: space-around;
+display: flex;
+align-items: center;
+}
+header .img-header{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+header .img-header div img{
+    height: 50px;
+border-radius: 100px;
+}
+header .title{
+    display: flex;
+    text-transform: capitalize;
+}
+header .title a{
+    color: black;
+    display: block;
+padding: 20px;
+}
+header .title a:hover{
+color: blue;
+transition: 1s;
+background-color: #5f9ea015;
+border-radius: 15px;
+
+}
+
+
+header input{
+    padding: 10px;
+font-size: 15px;
+cursor: pointer;
+
+border-radius: 5px;
+}
+.content{
+background-color: #00ffff29;
+padding: 1px;
+}
+.content .font{
+    align-items: center;
+    padding: 50px 20px;
+display: flex;
+justify-content: space-between;
+margin: 0 90px;
+
+}
+.content .font button{
+background-color: #d00f0e ;
+    display: flex;
+    color: white;
+    border-radius: 10px;
+    padding: 10px;
+    cursor: pointer;
+
+    animation-name: tro ;
+animation-iteration-count: infinite;
+
+    animation-duration: 6s;
+}
+
+@keyframes tro{
+0%{
+
+translate: 0 0 ;
+
+
+}
+25%{
+
+translate: -300px 0 ;
+
+
+}
+
+
+
+
+
+}
+
+
+
+
+
+.card-img{
+    margin-top: 50px;
+display: flex;
+padding: 20px;
+justify-content:center;
+gap: 30px;
+margin: 15px;
+align-items: center;
+
+}
+.card-img img{
+object-fit: cover;
+height:225px;
+border-radius:10px ;
+width: 322px;
+}
+.card-img .title{
+
+   
+padding: 20px;
+  width: 284px;
+}
+.card-img div{
+ background-color: white;
+}
+.card-img div h3{
+    margin: 0 0 10px 0;
+}
+h4{
+margin-top: 8px;
+text-decoration:underline ;
+gap: 10px;
+}
+
+
+
+
+
+/* Responsive media queries فقط بدون تعديل أي شيء آخر */
+
+@media (max-width: 1024px) {
+  header {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+  header .img-header {
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  header .title {
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+  }
+  header .title a {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+  header input {
+    width: 100%;
+    max-width: 300px;
+  }
+  .content .font {
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    margin: 0 10px !important;
+  }
+  .content .font button {
+    width: 100%;
+    max-width: 300px;
+    justify-content: center;
+  }
+  .card-img {
+    flex-direction: column !important;
+    align-items: center !important;
+    margin: 15px 10px !important;
+    gap: 20px !important;
+  }
+  .card-img div {
+    width: 90% !important;
+  }
+  .card-img img {
+    width: 100% !important;
+    height: auto !important;
+  }
+  .card-img .title {
+    width: 100% !important;
+    padding: 15px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  header .title a {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+  .content .font h2 {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+  .card-img .title h3 {
+    font-size: 1.2rem;
+  }
+  .card-img .title p {
+    font-size: 0.9rem;
+  }
+  .card-img .title h4 {
+    font-size: 0.9rem;
+  }
+}
